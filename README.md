@@ -31,4 +31,4 @@ This project is built with Flutter and combines:
 
 ## 👨‍💻 Developer
 
-**Abou Al-Fadl** ❤️
+**Abou Al-Fadl** 
